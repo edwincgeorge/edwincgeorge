@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Edwin 👋
 
-<!--
-**edwincgeorge/edwincgeorge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech Computer Science Student (KTU)  
+💻 Backend Developer | Computer Vision Enthusiast  
+🚀 Building Real-World Automation & Monitoring Systems  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Current Projects
+- 🚗 ANPR Vehicle Tracking & Accident Alert System
+- 🤖 WhatsApp Restaurant Booking Bot (Flask + Razorpay + WhatsApp Cloud API)
+- 🧠 Smart Monitoring Systems with Real-Time Data Processing
+
+---
+
+## 🛠 Tech Stack
+- Python
+- Flask
+- OpenCV
+- SQLite / SQL
+- REST APIs
+- Git & GitHub
+- Razorpay Integration
+- Webhooks & API Automation
+
+---
+
+## 📈 What I Like Building
+- Real-time systems
+- Secure backend architectures
+- Intelligent alert systems
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: 
+- Email: 
+
+---
+
+> “I build systems that solve practical problems.”
